@@ -1,0 +1,3 @@
+[AUDITORÍA ARCHIVO] [ALTA] Se registró al empleado Lucía Gómez en el puesto Desarrolladora Junior
+[AUDITORÍA ARCHIVO] [MODIFICACIÓN] El empleado Lucía Gómez cambió al puesto Desarrolladora Semi-Senior
+[AUDITORÍA ARCHIVO] [BAJA] Se dio de baja al empleado Lucía Gómez
